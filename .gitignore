@@ -223,3 +223,12 @@ __marimo__/
 .streamlit/secrets.toml
 
 nasa_firms_data/
+bulgaria_grid/
+open_meteo_data/
+copernicus_data/
+
+/outputs/
+mlruns/
+/mlflow.db*
+
+.env.example
